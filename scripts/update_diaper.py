@@ -349,14 +349,17 @@ def fetch_jirum_deals(existing):
                  stage=d.get("stage"), count=d.get("count")) for d in existing]
 
     def _is_dup(d):
-        # 같은 날 · 같은 가격 · 같은 브랜드·라인·매수이면 같은 딜로 본다
-        # (한쪽 제목에 단계 표기가 없어도 중복으로 잡되, 단계가 둘 다 적혔는데 다르면 다른 딜)
+        # 같은 날 · 같은 가격 · 같은 브랜드·라인이면 같은 딜로 본다.
+        # 제목에 단계/매수 표기가 없어 한쪽이 None 이면 중복으로 잡되,
+        # 둘 다 적혔는데 값이 다르면 다른 딜(다른 단계·다른 매수 구성).
         for e in seen:
-            if (e["date"], e["price"], e["brand"], e["line"], e["count"]) != \
-                    (d["date"], d["price"], d["brand"], d["line"], d["count"]):
+            if (e["date"], e["price"], e["brand"], e["line"]) != (d["date"], d["price"], d["brand"], d["line"]):
                 continue
-            if e["stage"] is None or d["stage"] is None or e["stage"] == d["stage"]:
-                return True
+            if e["stage"] is not None and d["stage"] is not None and e["stage"] != d["stage"]:
+                continue
+            if e["count"] is not None and d["count"] is not None and e["count"] != d["count"]:
+                continue
+            return True
         return False
     added, failed = [], 0
     for kw in JIRUM_KEYWORDS:
