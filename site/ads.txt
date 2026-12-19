@@ -1,0 +1,7 @@
+# ads.txt — 광고 승인 후 실제 값으로 바꿔 주세요.
+#
+# Google AdSense 승인을 받으면 아래 한 줄의 주석을 풀고 pub ID를 실제 값으로 바꿉니다.
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+#
+# 카카오 애드핏(AdFit)은 ads.txt 규격을 쓰지 않아 이 파일에 넣지 않습니다.
+# 이 파일은 사이트 루트(https://도메인/ads.txt)에 올려야 효력이 있습니다.
