@@ -1,8 +1,8 @@
 {
- "updated": "2026.12.19",
+ "updated": "2026.12.20",
  "deal_range": {
-  "from": "2026-11-19",
-  "to": "2026-12-19"
+  "from": "2026-11-20",
+  "to": "2026-12-20"
  },
  "brands": [
   "하기스",
@@ -256,8 +256,8 @@
    "modelName": "하기스 2025 네이처메이드 팬티형 5단계-여아용",
    "modelId": "138770790",
    "count": 264,
-   "price": 166860,
-   "per": 632,
+   "price": 165120,
+   "per": 625,
    "link": "https://price.enuri.com/catalog/138770607",
    "opt": "264매",
    "source": "enuri",
@@ -268,7 +268,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 10,
-   "thr": 600
+   "thr": 590
   },
   {
    "brand": "하기스",
@@ -456,8 +456,8 @@
    "modelName": "하기스 2026 매직컴포트 팬티형 4단계-공용",
    "modelId": "142942257",
    "count": 92,
-   "price": 46880,
-   "per": 510,
+   "price": 46870,
+   "per": 509,
    "link": "https://price.enuri.com/catalog/142942257",
    "opt": "92매",
    "source": "enuri",
@@ -481,7 +481,7 @@
    "modelName": "하기스 2026 매직컴포트 팬티형 5단계-공용",
    "modelId": "146998447",
    "count": 76,
-   "price": 46750,
+   "price": 46740,
    "per": 615,
    "link": "https://price.enuri.com/catalog/146998447",
    "opt": "76매",
@@ -542,7 +542,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 4,
+   "dealCount": 5,
    "thr": 230
   },
   {
@@ -562,12 +562,12 @@
    "opt": "696매",
    "source": "enuri",
    "id": "sku22",
-   "hot": 356,
-   "hotDate": "2026-12-01",
+   "hot": 327,
+   "hotDate": "2026-12-19",
    "hotSrc": "토스",
    "hotVia": "지름알림",
-   "hotTitle": "하기스 맥스드라이 밴드형 기저귀 공용 2단계 58매",
-   "dealCount": 4,
+   "hotTitle": "하기스 맥스드라이 밴드형 기저귀 2단계 116매",
+   "dealCount": 5,
    "thr": 270
   },
   {
@@ -592,7 +592,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 4,
+   "dealCount": 5,
    "thr": 320
   },
   {
@@ -617,7 +617,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 4,
+   "dealCount": 5,
    "thr": 390
   },
   {
@@ -642,7 +642,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 4,
+   "dealCount": 5,
    "thr": 470
   },
   {
@@ -667,7 +667,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 4,
+   "dealCount": 5,
    "thr": 590
   },
   {
@@ -692,7 +692,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 4,
+   "dealCount": 5,
    "thr": 320
   },
   {
@@ -717,7 +717,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 4,
+   "dealCount": 5,
    "thr": 380
   },
   {
@@ -742,7 +742,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 4,
+   "dealCount": 5,
    "thr": 350
   },
   {
@@ -767,7 +767,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 4,
+   "dealCount": 5,
    "thr": 560
   },
   {
@@ -792,7 +792,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 4,
+   "dealCount": 5,
    "thr": 640
   },
   {
@@ -1131,8 +1131,8 @@
    "modelName": "하기스 스킨에센셜 팬티형 5단계-공용",
    "modelId": "134579307",
    "count": 272,
-   "price": 266460,
-   "per": 980,
+   "price": 272000,
+   "per": 1000,
    "link": "https://price.enuri.com/catalog/134579311",
    "opt": "272매",
    "source": "enuri",
@@ -1143,7 +1143,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 1,
-   "thr": 930
+   "thr": 950
   },
   {
    "brand": "하기스",
@@ -1256,8 +1256,8 @@
    "modelName": "팸퍼스 2025 베이비드라이 팬티형 3단계-공용",
    "modelId": "128749347",
    "count": 184,
-   "price": 69840,
-   "per": 380,
+   "price": 70110,
+   "per": 381,
    "link": "https://price.enuri.com/catalog/128749347",
    "opt": "184매",
    "source": "enuri",
@@ -1631,8 +1631,8 @@
    "modelName": "팸퍼스 2026 NEW 터치 오브 네이처 팬티형 5단계-공용",
    "modelId": "146998209",
    "count": 240,
-   "price": 128000,
-   "per": 533,
+   "price": 131000,
+   "per": 546,
    "link": "https://price.enuri.com/catalog/146998209",
    "opt": "240매",
    "source": "enuri",
@@ -1981,8 +1981,8 @@
    "modelName": "보솜이 리얼코튼 오가니크 팬티형 점보형-여아용",
    "modelId": "64445577",
    "count": 32,
-   "price": 14760,
-   "per": 461,
+   "price": 15250,
+   "per": 477,
    "link": "https://price.enuri.com/catalog/64445577",
    "opt": "32매",
    "source": "enuri",
@@ -1993,7 +1993,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 2,
-   "thr": 430
+   "thr": 450
   },
   {
    "brand": "보솜이",
@@ -2481,8 +2481,8 @@
    "modelName": "페넬로페 씬씬씬 플러스 빅형 팬티형-남아용",
    "modelId": "49462954",
    "count": 96,
-   "price": 53010,
-   "per": 552,
+   "price": 54780,
+   "per": 571,
    "link": "https://price.enuri.com/catalog/49462954",
    "opt": "96매",
    "source": "enuri",
@@ -2493,7 +2493,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 1,
-   "thr": 520
+   "thr": 540
   },
   {
    "brand": "페넬로페",
@@ -3356,8 +3356,8 @@
    "modelName": "나비잠 시그니처 팬티형 대형-공용",
    "modelId": "106176827",
    "count": 180,
-   "price": 70930,
-   "per": 394,
+   "price": 73300,
+   "per": 407,
    "link": "https://price.enuri.com/catalog/106176830",
    "opt": "180매",
    "source": "enuri",
@@ -3368,7 +3368,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 4,
-   "thr": 370
+   "thr": 380
   },
   {
    "brand": "나비잠",
@@ -3381,8 +3381,8 @@
    "modelName": "나비잠 시그니처 팬티형 특대형-공용",
    "modelId": "106176915",
    "count": 104,
-   "price": 47290,
-   "per": 455,
+   "price": 48870,
+   "per": 470,
    "link": "https://price.enuri.com/catalog/106176915",
    "opt": "104매",
    "source": "enuri",
@@ -3393,7 +3393,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 4,
-   "thr": 430
+   "thr": 440
   },
   {
    "brand": "나비잠",
@@ -3406,8 +3406,8 @@
    "modelName": "나비잠 시그니처 팬티형 점보형-공용",
    "modelId": "106176984",
    "count": 88,
-   "price": 47290,
-   "per": 537,
+   "price": 48870,
+   "per": 555,
    "link": "https://price.enuri.com/catalog/106176984",
    "opt": "88매",
    "source": "enuri",
@@ -3418,7 +3418,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 4,
-   "thr": 510
+   "thr": 520
   },
   {
    "brand": "나비잠",
@@ -3431,37 +3431,12 @@
    "modelName": "나비잠 울트라씬 듀얼핏 밴드형 소형-공용",
    "modelId": "63726309",
    "count": 176,
-   "price": 39600,
-   "per": 225,
+   "price": 40920,
+   "per": 233,
    "link": "https://price.enuri.com/catalog/63726307",
    "opt": "176매",
    "source": "enuri",
    "id": "sku137",
-   "hot": null,
-   "hotDate": null,
-   "hotSrc": null,
-   "hotVia": null,
-   "hotTitle": null,
-   "dealCount": 7,
-   "thr": 210
-  },
-  {
-   "brand": "나비잠",
-   "line": "울트라씬듀얼핏",
-   "form": "밴드",
-   "stage": 3,
-   "gender": "공용",
-   "year": 0,
-   "weight": "6~11kg",
-   "modelName": "나비잠 울트라씬 듀얼핏 밴드형 중형-공용",
-   "modelId": "63726315",
-   "count": 240,
-   "price": 57370,
-   "per": 239,
-   "link": "https://price.enuri.com/catalog/63726315",
-   "opt": "240매",
-   "source": "enuri",
-   "id": "sku138",
    "hot": null,
    "hotDate": null,
    "hotSrc": null,
@@ -3474,6 +3449,31 @@
    "brand": "나비잠",
    "line": "울트라씬듀얼핏",
    "form": "밴드",
+   "stage": 3,
+   "gender": "공용",
+   "year": 0,
+   "weight": "6~11kg",
+   "modelName": "나비잠 울트라씬 듀얼핏 밴드형 중형-공용",
+   "modelId": "63726315",
+   "count": 240,
+   "price": 59280,
+   "per": 247,
+   "link": "https://price.enuri.com/catalog/63726315",
+   "opt": "240매",
+   "source": "enuri",
+   "id": "sku138",
+   "hot": null,
+   "hotDate": null,
+   "hotSrc": null,
+   "hotVia": null,
+   "hotTitle": null,
+   "dealCount": 7,
+   "thr": 230
+  },
+  {
+   "brand": "나비잠",
+   "line": "울트라씬듀얼핏",
+   "form": "밴드",
    "stage": 4,
    "gender": "공용",
    "year": 0,
@@ -3481,8 +3481,8 @@
    "modelName": "나비잠 울트라씬 듀얼핏 밴드형 대형-공용",
    "modelId": "63726329",
    "count": 216,
-   "price": 57370,
-   "per": 266,
+   "price": 59280,
+   "per": 274,
    "link": "https://price.enuri.com/catalog/63726329",
    "opt": "216매",
    "source": "enuri",
@@ -3493,7 +3493,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 7,
-   "thr": 250
+   "thr": 260
   },
   {
    "brand": "나비잠",
@@ -3506,8 +3506,8 @@
    "modelName": "나비잠 울트라씬 듀얼핏 밴드형 특대형-공용",
    "modelId": "63726320",
    "count": 192,
-   "price": 57370,
-   "per": 299,
+   "price": 59280,
+   "per": 309,
    "link": "https://price.enuri.com/catalog/63726320",
    "opt": "192매",
    "source": "enuri",
@@ -3518,7 +3518,7 @@
    "hotVia": "지름알림",
    "hotTitle": "나비잠 울트라씬 듀얼핏 밴드형 특대형 32매 1팩",
    "dealCount": 7,
-   "thr": 280
+   "thr": 290
   },
   {
    "brand": "나비잠",
@@ -3531,8 +3531,8 @@
    "modelName": "나비잠 울트라씬 듀얼핏 팬티형 중형-공용",
    "modelId": "50471328",
    "count": 192,
-   "price": 52460,
-   "per": 273,
+   "price": 52650,
+   "per": 274,
    "link": "https://price.enuri.com/catalog/50471328",
    "opt": "192매",
    "source": "enuri",
@@ -3543,7 +3543,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 7,
-   "thr": 250
+   "thr": 260
   },
   {
    "brand": "나비잠",
@@ -3556,8 +3556,8 @@
    "modelName": "나비잠 울트라씬 듀얼핏 팬티형 대형-공용",
    "modelId": "26860810",
    "count": 180,
-   "price": 52460,
-   "per": 291,
+   "price": 54210,
+   "per": 301,
    "link": "https://price.enuri.com/catalog/26860810",
    "opt": "180매",
    "source": "enuri",
@@ -3568,7 +3568,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 7,
-   "thr": 270
+   "thr": 280
   },
   {
    "brand": "나비잠",
@@ -3581,8 +3581,8 @@
    "modelName": "나비잠 울트라씬 듀얼핏 팬티형 특대형-공용",
    "modelId": "26860814",
    "count": 156,
-   "price": 52460,
-   "per": 336,
+   "price": 54210,
+   "per": 348,
    "link": "https://price.enuri.com/catalog/26860814",
    "opt": "156매",
    "source": "enuri",
@@ -3593,7 +3593,7 @@
    "hotVia": "지름알림",
    "hotTitle": "나비잠 울트라씬 듀얼핏 팬티 XL 26매 1팩",
    "dealCount": 7,
-   "thr": 310
+   "thr": 330
   },
   {
    "brand": "나비잠",
@@ -3606,8 +3606,8 @@
    "modelName": "나비잠 울트라씬 듀얼핏 팬티형 점보형-공용",
    "modelId": "26860808",
    "count": 132,
-   "price": 52460,
-   "per": 397,
+   "price": 54210,
+   "per": 411,
    "link": "https://price.enuri.com/catalog/26860808",
    "opt": "132매",
    "source": "enuri",
@@ -3618,7 +3618,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 7,
-   "thr": 370
+   "thr": 390
   },
   {
    "brand": "나비잠",
@@ -3781,8 +3781,8 @@
    "modelName": "킨도 뉴 올데이 팬티형 4단계-공용",
    "modelId": "131749821",
    "count": 104,
-   "price": 59040,
-   "per": 568,
+   "price": 34180,
+   "per": 329,
    "link": "https://price.enuri.com/catalog/131749821",
    "opt": "104매",
    "source": "enuri",
@@ -3793,7 +3793,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 0,
-   "thr": 530
+   "thr": 310
   },
   {
    "brand": "킨도",
@@ -3906,7 +3906,7 @@
    "modelName": "킨도 오슬림 베베가드 팬티형 4단계-공용",
    "modelId": "121211733",
    "count": 108,
-   "price": 67200,
+   "price": 67190,
    "per": 622,
    "link": "https://price.enuri.com/catalog/121211733",
    "opt": "108매",
@@ -4181,8 +4181,8 @@
    "modelName": "킨도 베베가드 네이처 팬티형 4단계-공용",
    "modelId": "147041432",
    "count": 102,
-   "price": 96300,
-   "per": 944,
+   "price": 99510,
+   "per": 976,
    "link": "https://price.enuri.com/catalog/147041436",
    "opt": "102매",
    "source": "enuri",
@@ -4256,8 +4256,8 @@
    "modelName": "킨도 업앤플레이 팬티형 4단계-공용",
    "modelId": "142941915",
    "count": 96,
-   "price": 49970,
-   "per": 521,
+   "price": 51640,
+   "per": 538,
    "link": "https://price.enuri.com/catalog/142941915",
    "opt": "96매",
    "source": "enuri",
@@ -4268,7 +4268,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 0,
-   "thr": 490
+   "thr": 510
   },
   {
    "brand": "킨도",
@@ -4342,7 +4342,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 1,
+   "dealCount": 2,
    "thr": 370
   },
   {
@@ -4367,7 +4367,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 1,
+   "dealCount": 2,
    "thr": 410
   },
   {
@@ -4392,7 +4392,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 1,
+   "dealCount": 2,
    "thr": 450
   },
   {
@@ -4417,7 +4417,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "킨도 오슬림 밴드형 기저귀 5단계 28매입 4팩",
-   "dealCount": 1,
+   "dealCount": 2,
    "thr": 440
   },
   {
@@ -4442,7 +4442,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 1,
+   "dealCount": 2,
    "thr": 490
   },
   {
@@ -4467,7 +4467,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 1,
+   "dealCount": 2,
    "thr": 490
   },
   {
@@ -4492,7 +4492,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 1,
+   "dealCount": 2,
    "thr": 370
   },
   {
@@ -4531,8 +4531,8 @@
    "modelName": "킨도 오슬림 가디언즈 팬티형 5단계-공용",
    "modelId": "120750151",
    "count": 72,
-   "price": 40690,
-   "per": 565,
+   "price": 42050,
+   "per": 584,
    "link": "https://price.enuri.com/catalog/120750151",
    "opt": "72매",
    "source": "enuri",
@@ -4543,7 +4543,7 @@
    "hotVia": "지름알림",
    "hotTitle": "킨도 오슬림 가디언즈 팬티형 기저귀 5단계 72매 3팩",
    "dealCount": 3,
-   "thr": 530
+   "thr": 550
   },
   {
    "brand": "킨도",
@@ -4731,8 +4731,8 @@
    "modelName": "모모래빗 뉴 에코프레쉬 팬티 4단계 대형 공용",
    "modelId": "101926266",
    "count": 224,
-   "price": 63150,
-   "per": 282,
+   "price": 78960,
+   "per": 353,
    "link": "https://price.enuri.com/catalog/101926266",
    "opt": "224매",
    "source": "enuri",
@@ -4743,7 +4743,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 0,
-   "thr": 260
+   "thr": 330
   },
   {
    "brand": "모모래빗",
@@ -4756,8 +4756,8 @@
    "modelName": "모모래빗 에코드라이 팬티형 대형-공용",
    "modelId": "80924204",
    "count": 224,
-   "price": 63150,
-   "per": 282,
+   "price": 74120,
+   "per": 331,
    "link": "https://price.enuri.com/catalog/80924204",
    "opt": "224매",
    "source": "enuri",
@@ -4768,7 +4768,7 @@
    "hotVia": "선물특가",
    "hotTitle": "[모모래빗] 에코드라이 팬티기저귀 L (4팩) (28매 4팩 총112매)",
    "dealCount": 3,
-   "thr": 260
+   "thr": 310
   },
   {
    "brand": "모모래빗",
@@ -4806,8 +4806,8 @@
    "modelName": "모모래빗 에코드라이 팬티형 점보형-공용",
    "modelId": "80924208",
    "count": 144,
-   "price": 63150,
-   "per": 439,
+   "price": 76410,
+   "per": 531,
    "link": "https://price.enuri.com/catalog/80924209",
    "opt": "144매",
    "source": "enuri",
@@ -4818,7 +4818,7 @@
    "hotVia": "선물특가",
    "hotTitle": "[모모래빗] 에코드라이 팬티기저귀 XXL (4팩) (18매 4팩 총 72매)",
    "dealCount": 3,
-   "thr": 410
+   "thr": 500
   },
   {
    "brand": "모모래빗",
@@ -4856,8 +4856,8 @@
    "modelName": "모모래빗 에코씽씽 밴드 기저귀 소형-공용",
    "modelId": "66081712",
    "count": 288,
-   "price": 76170,
-   "per": 264,
+   "price": 83700,
+   "per": 291,
    "link": "https://price.enuri.com/catalog/66081724",
    "opt": "288매",
    "source": "enuri",
@@ -4868,7 +4868,7 @@
    "hotVia": "선물특가",
    "hotTitle": "[모모래빗] 에코씽씽 밴드기저귀 S (4팩) (36매 4팩 총 144매)",
    "dealCount": 6,
-   "thr": 250
+   "thr": 270
   },
   {
    "brand": "모모래빗",
@@ -4931,8 +4931,8 @@
    "modelName": "모모래빗 2021 에코씽씽 밴드형 특대형-공용",
    "modelId": "66081715",
    "count": 224,
-   "price": 81450,
-   "per": 364,
+   "price": 83700,
+   "per": 374,
    "link": "https://price.enuri.com/catalog/66081719",
    "opt": "224매",
    "source": "enuri",
@@ -4943,7 +4943,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 6,
-   "thr": 340
+   "thr": 350
   },
   {
    "brand": "모모래빗",
@@ -5056,8 +5056,8 @@
    "modelName": "모모래빗 에코컴포트핏 팬티 기저귀 대형-공용",
    "modelId": "115095230",
    "count": 224,
-   "price": 63150,
-   "per": 282,
+   "price": 66550,
+   "per": 297,
    "link": "https://price.enuri.com/catalog/115095230",
    "opt": "224매",
    "source": "enuri",
@@ -5068,7 +5068,7 @@
    "hotVia": "롯데아이몰 특가",
    "hotTitle": "모모래빗 12/10-13 특가 낮기저귀 에코씽씽 컴포트핏 팬티 기저귀 4팩",
    "dealCount": 4,
-   "thr": 260
+   "thr": 280
   },
   {
    "brand": "모모래빗",
@@ -5081,8 +5081,8 @@
    "modelName": "모모래빗 에코컴포트핏 팬티 기저귀 특대형-공용",
    "modelId": "109249560",
    "count": 176,
-   "price": 67900,
-   "per": 386,
+   "price": 75800,
+   "per": 431,
    "link": "https://price.enuri.com/catalog/109249560",
    "opt": "176매",
    "source": "enuri",
@@ -5093,7 +5093,7 @@
    "hotVia": "선물특가",
    "hotTitle": "[모모래빗] 에코 컴포트핏 팬티기저귀 XL (4팩) (22매 4팩 총88매)",
    "dealCount": 4,
-   "thr": 360
+   "thr": 400
   },
   {
    "brand": "모모래빗",
@@ -5106,8 +5106,8 @@
    "modelName": "모모래빗 에코컴포트핏 팬티 기저귀 점보형-공용",
    "modelId": "101567771",
    "count": 144,
-   "price": 63150,
-   "per": 439,
+   "price": 66550,
+   "per": 462,
    "link": "https://price.enuri.com/catalog/101567771",
    "opt": "144매",
    "source": "enuri",
@@ -5118,7 +5118,7 @@
    "hotVia": "선물특가",
    "hotTitle": "[모모래빗] 에코 컴포트핏 팬티기저귀 XXL (4팩) (18매 4팩 총72매)",
    "dealCount": 4,
-   "thr": 410
+   "thr": 430
   },
   {
    "brand": "모모래빗",
@@ -5306,7 +5306,7 @@
    "modelName": "마미포코 FLEX팬티 5단계-남아용",
    "modelId": "111425517",
    "count": 264,
-   "price": 108460,
+   "price": 108450,
    "per": 411,
    "link": "https://price.enuri.com/catalog/111425517",
    "opt": "264매",
@@ -5331,8 +5331,8 @@
    "modelName": "마미포코 꿀잠팬티 팬티형 4단계-공용",
    "modelId": "50289452",
    "count": 144,
-   "price": 52110,
-   "per": 362,
+   "price": 53840,
+   "per": 374,
    "link": "https://price.enuri.com/catalog/12867375",
    "opt": "144매",
    "source": "enuri",
@@ -5343,7 +5343,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 0,
-   "thr": 340
+   "thr": 350
   },
   {
    "brand": "마미포코",
@@ -5406,8 +5406,8 @@
    "modelName": "마미포코 무표백 밴드형 3단계-공용",
    "modelId": "148894335",
    "count": 180,
-   "price": 56120,
-   "per": 312,
+   "price": 57990,
+   "per": 322,
    "link": "https://price.enuri.com/catalog/136041118",
    "opt": "180매",
    "source": "enuri",
@@ -5418,7 +5418,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 0,
-   "thr": 290
+   "thr": 300
   },
   {
    "brand": "마미포코",
@@ -5431,8 +5431,8 @@
    "modelName": "마미포코 무표백 밴드형 4단계-공용",
    "modelId": "136041127",
    "count": 150,
-   "price": 56120,
-   "per": 374,
+   "price": 57990,
+   "per": 387,
    "link": "https://price.enuri.com/catalog/136041127",
    "opt": "150매",
    "source": "enuri",
@@ -5443,7 +5443,7 @@
    "hotVia": null,
    "hotTitle": null,
    "dealCount": 0,
-   "thr": 350
+   "thr": 360
   },
   {
    "brand": "마미포코",
@@ -6972,6 +6972,20 @@
   }
  ],
  "deals": [
+  {
+   "date": "2026-12-19",
+   "src": "토스",
+   "via": "지름알림",
+   "brand": "하기스",
+   "line": "맥스드라이",
+   "form": "밴드",
+   "stage": 2,
+   "title": "하기스 맥스드라이 밴드형 기저귀 2단계 116매",
+   "price": 37880,
+   "count": 116,
+   "per": 327,
+   "url": "https://shopping.toss.im/c/336118547"
+  },
   {
    "date": "2026-12-18",
    "src": "오늘의집",
@@ -8562,6 +8576,20 @@
    "count": 128,
    "url": "https://shopping.toss.im/c/145348997",
    "per": 400
+  },
+  {
+   "date": "2026-11-27",
+   "src": "토스",
+   "via": "지름알림",
+   "brand": "킨도",
+   "line": "오슬림",
+   "form": "밴드",
+   "stage": 5,
+   "title": "킨도 오슬림 밴드형 기저귀 5단계 28매입 4팩",
+   "price": 45000,
+   "count": null,
+   "per": null,
+   "url": "https://shopping.toss.im/c/141965643"
   },
   {
    "date": "2026-11-26",
