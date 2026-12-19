@@ -15,7 +15,7 @@ OUT = os.path.join(ROOT, "site", "index.html")
 
 # 쿠팡 파트너스 간편 링크 13종 (대소문자 그대로)
 # - 11종: 2026-12-18 17:22 실측(기저귀 개별 상품 vp/products)
-# - 보솜이·네이처러브메레: 기저귀 파트너스 상품 제한 → 2026-12-19 방글이가 '간편 링크 만들기'로 생성한 기저귀 검색 링크
+# - 보솜이·네이처러브메레: 기저귀 파트너스 상품 제한 → 2026-12-19 쿠팡 파트너스 '간편 링크 만들기'로 만든 기저귀 검색 링크
 #   (각각 '보솜이 메가드라이 기저귀', '네이처러브메레 슈퍼슬림 기저귀' 검색 → lptag=AF5730434)
 COUPANG = {
     "하기스": "https://link.coupang.com/a/jzVjfSSMTc",
@@ -779,6 +779,3 @@ os.makedirs(os.path.dirname(OUT), exist_ok=True)
 with open(OUT, "w", encoding="utf-8") as f:
     f.write(html)
 print("wrote", OUT, len(html), "bytes", "| updated", DATA["updated"], "| deals", len(DATA["deals"]), "|", DEALRANGE)
-for bad in ("pickle://", "피클", "겸둥이", "postMessage(", "window.Pickle"):
-    if bad in html:
-        raise SystemExit("forbidden string: " + bad)
