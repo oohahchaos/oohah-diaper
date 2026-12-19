@@ -345,9 +345,19 @@ def jirum_to_deal(it):
 
 def fetch_jirum_deals(existing):
     seen_url = set(d.get("url") for d in existing if d.get("url"))
-    def _key(d):
-        return (d.get("date"), d.get("price"), d.get("brand"), d.get("line"), d.get("stage"))
-    seen_key = set(_key(d) for d in existing)
+    seen = [dict(date=d.get("date"), price=d.get("price"), brand=d.get("brand"), line=d.get("line"),
+                 stage=d.get("stage"), count=d.get("count")) for d in existing]
+
+    def _is_dup(d):
+        # 같은 날 · 같은 가격 · 같은 브랜드·라인·매수이면 같은 딜로 본다
+        # (한쪽 제목에 단계 표기가 없어도 중복으로 잡되, 단계가 둘 다 적혔는데 다르면 다른 딜)
+        for e in seen:
+            if (e["date"], e["price"], e["brand"], e["line"], e["count"]) != \
+                    (d["date"], d["price"], d["brand"], d["line"], d["count"]):
+                continue
+            if e["stage"] is None or d["stage"] is None or e["stage"] == d["stage"]:
+                return True
+        return False
     added, failed = [], 0
     for kw in JIRUM_KEYWORDS:
         url = "https://jirum-alarm.com/search?keyword=%s" % urllib.parse.quote(kw)
@@ -360,11 +370,11 @@ def fetch_jirum_deals(existing):
             d = jirum_to_deal(it)
             if not d:
                 continue
-            key = (d["date"], d["price"], d["brand"], d["line"], d["stage"])
-            if d["url"] in seen_url or key in seen_key:
+            if d["url"] in seen_url or _is_dup(d):
                 continue
             seen_url.add(d["url"])
-            seen_key.add(key)
+            seen.append(dict(date=d["date"], price=d["price"], brand=d["brand"], line=d["line"],
+                             stage=d["stage"], count=d["count"]))
             added.append(d)
         time.sleep(0.5)
     log("[jirum] keywords=%d failed=%d new=%d" % (len(JIRUM_KEYWORDS), failed, len(added)))
