@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-21",
+  "src": "토스",
+  "via": "지름알림",
+  "brand": "하기스",
+  "line": "맥스드라이",
+  "form": "밴드",
+  "stage": 4,
+  "title": "하기스 맥스드라이 밴드형 기저귀 4단계 60매",
+  "price": 29500,
+  "count": 60,
+  "per": 492,
+  "url": "https://shopping.toss.im/c/2819067013"
+ },
+ {
+  "date": "2026-12-21",
+  "src": "토스",
+  "via": "지름알림",
+  "brand": "나비잠",
+  "line": "매직소프트",
+  "form": "밴드",
+  "stage": null,
+  "title": "나비잠 매직소프트 밴드 기저귀 2XL 28매 1팩",
+  "price": 12400,
+  "count": 28,
+  "per": 443,
+  "url": "https://shopping.toss.im/c/32001595"
+ },
+ {
   "date": "2026-12-20",
   "src": "토스",
   "via": "지름알림",
@@ -1138,6 +1166,20 @@
   "count": 40,
   "per": 320,
   "url": "https://shopping.toss.im/c/422600265"
+ },
+ {
+  "date": "2026-12-13",
+  "src": "토스",
+  "via": "지름알림",
+  "brand": "마미포코",
+  "line": "하이퍼드라이",
+  "form": "팬티",
+  "stage": 5,
+  "title": "마미포코 하이퍼드라이 팬티형 기저귀 남아 5단계 34매입 3팩 102매",
+  "price": 61100,
+  "count": null,
+  "per": null,
+  "url": "https://shopping.toss.im/c/119717511"
  },
  {
   "date": "2026-12-12",
