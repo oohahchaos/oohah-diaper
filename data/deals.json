@@ -1,5 +1,47 @@
 [
  {
+  "date": "2026-12-22",
+  "src": "토스",
+  "via": "지름알림",
+  "brand": "하기스",
+  "line": "네이처메이드",
+  "form": "밴드",
+  "stage": 4,
+  "title": "하기스 네이처메이드 밴드형 기저귀 공용 4단계 80매",
+  "price": 38600,
+  "count": 80,
+  "per": 483,
+  "url": "https://shopping.toss.im/c/336037273"
+ },
+ {
+  "date": "2026-12-22",
+  "src": "토스",
+  "via": "지름알림",
+  "brand": "하기스",
+  "line": "네이처메이드",
+  "form": "팬티",
+  "stage": 6,
+  "title": "하기스 2025 네이처메이드 팬티형 기저귀 남아용 6단계 76매",
+  "price": 57500,
+  "count": 76,
+  "per": 757,
+  "url": "https://shopping.toss.im/c/336086763"
+ },
+ {
+  "date": "2026-12-22",
+  "src": "지마켓",
+  "via": "베이비핫딜",
+  "brand": "하기스",
+  "line": "보송보송",
+  "form": null,
+  "stage": null,
+  "title": "지마켓)하기스 보송보송 기저귀 2박스 62,690원",
+  "price": 62690,
+  "count": null,
+  "per": null,
+  "url": "https://bbhd.kr/bbs/bbs/board.php?bo_table=free&wr_id=37864"
+ },
+ {
   "date": "2026-12-21",
   "src": "토스",
   "via": "지름알림",
@@ -26,6 +68,20 @@
   "count": 28,
   "per": 443,
   "url": "https://shopping.toss.im/c/32001595"
+ },
+ {
+  "date": "2026-12-21",
+  "src": "지마켓",
+  "via": "베이비핫딜",
+  "brand": "하기스",
+  "line": "맥스드라이",
+  "form": null,
+  "stage": 4,
+  "title": "지마켓)하기스 맥스드라이 기저귀 3박스 체감가 121,400원",
+  "price": 121400,
+  "count": null,
+  "per": 389,
+  "url": "https://bbhd.kr/bbs/bbs/board.php?bo_table=free&wr_id=37838"
  },
  {
   "date": "2026-12-20",
@@ -455,6 +511,20 @@
   "count": 20,
   "per": 520,
   "url": "https://shopping.toss.im/c/140168885"
+ },
+ {
+  "date": "2026-12-18",
+  "src": "지마켓",
+  "via": "베이비핫딜",
+  "brand": "팸퍼스",
+  "line": "베이비드라이",
+  "form": null,
+  "stage": 5,
+  "title": "지마켓)팸퍼스 베이비드라이 기저귀 한박스 48,000원",
+  "price": 48000,
+  "count": null,
+  "per": null,
+  "url": "https://bbhd.kr/bbs/bbs/board.php?bo_table=free&wr_id=37746"
  },
  {
   "date": "2026-12-17",
@@ -1516,6 +1586,20 @@
   "per": 514
  },
  {
+  "date": "2026-12-03",
+  "src": "오늘의집",
+  "via": "베이비핫딜",
+  "brand": "나비잠",
+  "line": "울트라씬듀얼핏",
+  "form": null,
+  "stage": null,
+  "title": "오늘의집)나비잠 울트라씬듀얼핏 기저귀 6팩 47,540원",
+  "price": 47540,
+  "count": null,
+  "per": null,
+  "url": "https://bbhd.kr/bbs/bbs/board.php?bo_table=free&wr_id=37387"
+ },
+ {
   "date": "2026-12-02",
   "src": "11번가",
   "via": "베이비핫딜",
@@ -1587,6 +1671,20 @@
   "count": null,
   "per": null,
   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu\\u0026page=1\\u0026divpage=89\\u0026no=753070"
+ },
+ {
+  "date": "2026-12-01",
+  "src": "지마켓",
+  "via": "베이비핫딜",
+  "brand": "하기스",
+  "line": "매직컴포트",
+  "form": null,
+  "stage": 4,
+  "title": "지마켓)하기스 매직컴포트 기저귀 3박스 97,540원",
+  "price": 97540,
+  "count": null,
+  "per": 353,
+  "url": "https://bbhd.kr/bbs/bbs/board.php?bo_table=free&wr_id=37357"
  },
  {
   "date": "2026-11-30",
@@ -1687,6 +1785,20 @@
   "count": null,
   "per": null,
   "url": "https://shopping.toss.im/c/141965643"
+ },
+ {
+  "date": "2026-11-27",
+  "src": "11번가",
+  "via": "베이비핫딜",
+  "brand": "팸퍼스",
+  "line": "통잠팬티",
+  "form": "팬티",
+  "stage": null,
+  "title": "11번가)팸퍼스 통잠팬티 기저귀 2박스 체감가 75,160원",
+  "price": 75160,
+  "count": null,
+  "per": null,
+  "url": "https://bbhd.kr/bbs/bbs/board.php?bo_table=free&wr_id=37272"
  },
  {
   "date": "2026-11-26",
