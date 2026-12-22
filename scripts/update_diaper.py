@@ -20,6 +20,7 @@ import json
 import os
 import re
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -55,8 +56,9 @@ def log(*a):
 
 
 def http_get(url, timeout=25, tries=3, backoff=1.5):
-    """(status, body). 마지막 예외는 status=0 으로 돌려준다."""
-    last = "unknown"
+    """(status, body). HTTP 오류는 그 상태 코드(예: 403)와 'HTTP NNN' 문자열을,
+    연결 실패는 status=0 과 오류 문자열을 돌려준다."""
+    last_status, last = 0, "unknown"
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers=HDRS)
@@ -64,13 +66,13 @@ def http_get(url, timeout=25, tries=3, backoff=1.5):
                 body = r.read().decode("utf-8", errors="ignore")
                 return r.status, body
         except urllib.error.HTTPError as e:  # noqa
-            last = "HTTP %s" % e.code
+            last_status, last = e.code, "HTTP %s" % e.code
             if e.code in (400, 401, 403, 404, 410):
                 break
         except Exception as e:  # noqa
-            last = "%s: %s" % (type(e).__name__, e)
+            last_status, last = 0, "%s: %s" % (type(e).__name__, e)
         time.sleep(backoff * (i + 1))
-    return 0, last
+    return last_status, last
 
 
 # ── 1. 에누리 카탈로그 최저가 ────────────────────────────────────────────────
@@ -80,8 +82,10 @@ def enuri_fetch(sku):
     if not opt_id.isdigit():
         return None, "bad link"
     status, body = http_get("https://price.enuri.com/catalog/%s" % opt_id)
+    if status in (401, 403, 429):
+        return None, "blocked (HTTP %d)" % status
     if status != 200 or len(body) < 20000:
-        return None, "blocked/fetch fail (%s, %d bytes)" % (status, len(body if isinstance(body, str) else ""))
+        return None, "fetch fail (%s, %d bytes)" % (status, len(body if isinstance(body, str) else ""))
     t = re.search(r'<meta property="og:title" content="([^"]*)"', body)
     title = t.group(1) if t else ""
     d = re.search(r'<meta property="og:description" content="최저가 ([0-9,]+)원"', body)
@@ -104,14 +108,33 @@ def refresh_enuri(skus):
     log("[enuri] fetching %d catalog pages ..." % len(targets))
     results = {}
 
+    # 전면 차단(403·429)이면 첫 8건에서 바로 멈춘다. 성공이 하나도 없는 채로
+    # 251개 페이지를 계속 두드리면 차단만 오래가고 로그에도 사유가 남지 않는다.
+    stop = threading.Event()
+    gate = threading.Lock()
+    state = {"streak": 0, "ok": 0}
+
     def work(s):
+        if stop.is_set():
+            return s["id"], None, "skipped (blocked)"
         p, err = enuri_fetch(s)
+        if p is not None:
+            with gate:
+                state["ok"] += 1
+                state["streak"] = 0
+        elif err and err.startswith("blocked"):
+            with gate:
+                state["streak"] += 1
+                if state["ok"] == 0 and state["streak"] >= 8:
+                    stop.set()
         time.sleep(0.15)
         return s["id"], p, err
 
     with ThreadPoolExecutor(max_workers=4) as ex:
         for sid, p, err in ex.map(work, targets):
             results[sid] = (p, err)
+    if stop.is_set():
+        log("[enuri] blocked on first %d requests -> stopped early" % state["streak"])
 
     ok = changed = skipped = 0
     reasons = {}
@@ -443,7 +466,12 @@ def main():
     log("== diaper update %s (KST) | skus=%d deals=%d" % (TODAY.isoformat(), len(skus), len(deals_all)))
     enuri_ok, enuri_skip = refresh_enuri(skus)
     if enuri_ok == 0:
-        log("!! enuri: no SKU could be confirmed (blocked?). Nothing written; keeping previous site data.")
+        msg = ("enuri: no SKU could be confirmed (blocked?). "
+               "Nothing written; keeping previous site data.")
+        log("!! " + msg)
+        print("::error title=enuri blocked::에누리 %d개 상품 중 0개만 확인돼(HTTP 403 등 차단) "
+              "가격 갱신을 건너뛰고 이전 데이터를 유지했습니다. "
+              "GitHub Actions IP에서 에누리가 차단 중인지 확인 필요." % enuri_skip, flush=True)
         return 2
     refresh_danawa(skus)
 
