@@ -96,6 +96,8 @@ h1 .hl{position:relative;display:inline-block}
 h1 .hl::after{content:"";position:absolute;left:-2px;right:-2px;bottom:1px;height:9px;background:var(--ochre-soft);z-index:-1}
 .lede{margin:0 0 10px;color:var(--ink2);font-size:12.5px;line-height:1.55}
 .lede b{color:var(--ink);font-weight:650}
+.asof{margin:-2px 0 10px;font-size:11px;line-height:1.5;color:var(--ink2);letter-spacing:-.005em}
+.asof b{font-family:var(--mono);font-weight:600;color:var(--ink)}
 
 /* ── 필터 ── */
 .panel{margin:0 0 8px}
@@ -270,7 +272,8 @@ details.tl[open] summary::after{content:"－"}
   <div class="topline"><span><i class="dot"></i>OOHAH CHAOS · 육아 살림 도구</span><span><b id="updTop">__UPDATED__</b> 기준</span></div>
   <div class="rule"></div>
   <h1>기저귀 <span class="hl">장당 최저가</span><br>핫딜 추적기</h1>
-  <p class="lede"><b>__NBRANDS__개 브랜드 · __NSKUS__개 상품</b>의 __UPDATED__ 확인 최저가(장당 · 에누리·다나와)와 최근 30일 핫딜을 한 화면에. 내가 본 딜이 쟁여템인지도 10초면 판독해요.</p>
+  <p class="lede"><b>__NBRANDS__개 브랜드 · __NSKUS__개 상품</b>의 __PRICEASOF__ 확인 최저가(장당 · 에누리·다나와)와 최근 30일 핫딜을 한 화면에. 내가 본 딜이 쟁여템인지도 10초면 판독해요.</p>
+  <p class="asof" id="priceAsOf">기준 단가 마지막 확인일: <b>__PRICEASOF__</b> (핫딜은 매일 갱신)</p>
   <p class="disclosure" id="coupangNotice"><b>쿠팡 파트너스 고지</b> · 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
 
   <div class="ad-slot ad-slot-top" aria-hidden="true"><!-- AdSense / AdFit 태그 자리 --></div>
@@ -309,7 +312,7 @@ details.tl[open] summary::after{content:"－"}
 
   <details class="howto">
     <summary>숫자 읽는 법 · 쟁여템 기준가 계산 공식</summary>
-    <p><b>최저가(장당)</b> = __UPDATED__ 에누리 가격비교·다나와에서 확인된 가장 싼 구성의 장당 가격(배송비 포함, 카드 청구할인·쿠폰 별도). 에누리 카탈로그에 없는 라인·단계는 다나와 검색 최저가(판매처 링크)나 확인된 직판 최저가로 채웠고, 카드에 <b>에누리 최저가</b>·<b>다나와 최저가</b>처럼 출처를 표시했어요. 카드할인·쿠폰을 적용하면 더 내려갈 수 있어요.</p>
+    <p><b>최저가(장당)</b> = __PRICEASOF__ 에누리 가격비교·다나와에서 확인된 가장 싼 구성의 장당 가격(배송비 포함, 카드 청구할인·쿠폰 별도). 에누리 카탈로그에 없는 라인·단계는 다나와 검색 최저가(판매처 링크)나 확인된 직판 최저가로 채웠고, 카드에 <b>에누리 최저가</b>·<b>다나와 최저가</b>처럼 출처를 표시했어요. 카드할인·쿠폰을 적용하면 더 내려갈 수 있어요.</p>
     <p><b>최근 핫딜 최저</b> = __DEALRANGE__ 지름알림·뽐뿌·베이비핫딜·쿠팡 등에서 실제로 확인된 게시물 중 같은 라인·형태·단계(성별이 적힌 상품은 같은 성별)의 장당 최저가. <b>지금 살 수 있는 가격이 아니라 지난 딜 기록</b>이고, 매수 표기가 없는 딜은 장당 비교에서 빼고 타임라인에만 담았어요.</p>
     <p><b>쟁여템 기준가</b> = (최저가 vs 최근 핫딜 최저 중 낮은 값) × 0.95, 10원 단위 내림. 이 가격 이하면 “무조건 구매” 구간이에요.</p>
     <p><b>판독 4단계</b> = 역대급 쟁여템(기준가 이하) / 괜찮은 핫딜(최저 기록 이하) / 최저가 수준(최저가 +5% 이내) / 비쌈·패스.</p>
@@ -325,7 +328,7 @@ details.tl[open] summary::after{content:"－"}
   <div class="ad-slot ad-slot-bottom" aria-hidden="true"><!-- AdSense / AdFit 태그 자리 --></div>
 
   <div class="foot">
-    <b>데이터 기준일</b> · __UPDATED__. 온라인 최저가는 에누리 가격비교·다나와 조회값(일부 직판 확인분 포함), 핫딜은 __DEALRANGE__ 게시·확인분만 담았어요. 확인되지 않은 날짜·가격은 넣지 않았어요. 가격은 매일 바뀌니 결제 전 꼭 확인하세요.<br><br>
+    <b>데이터 기준일</b> · __UPDATED__ (기준 단가 마지막 확인일 __PRICEASOF__, 상품 카드마다 확인일 표시). 온라인 최저가는 에누리 가격비교·다나와 조회값(일부 직판 확인분 포함), 핫딜은 __DEALRANGE__ 게시·확인분만 담았어요. 확인되지 않은 날짜·가격은 넣지 않았어요. 가격은 매일 바뀌니 결제 전 꼭 확인하세요.<br><br>
     <b>주의</b> · 핫딜은 카드할인·쿠폰·선착순·타겟쿠폰 여부에 따라 변동될 수 있어요. 단계·매수·구성이 다르면 장당 비교가 달라져요.<br><br>
     <b>쿠팡 파트너스 고지</b> · 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 카드의 최저가는 에누리 가격비교·다나와 조회값이고, <b>쿠팡에서 이 브랜드 보기</b> 버튼은 브랜드별 대표 상품·브랜드 페이지(쿠팡 파트너스)로 연결돼요. 카드에 적힌 단계·매수와 정확히 같은 상품이 아닐 수 있어요. 실제 판매가·재고·구성은 판매처에서 확인하세요.<br><br>
     <span class="brand">우아한카오스 · OOHAH CHAOS</span><br>
@@ -536,7 +539,7 @@ details.tl[open] summary::after{content:"－"}
       '</div>' +
       '<div class="card-main">' +
         '<div><div class="big-cap">' + srcCap + ' · 장당</div><div class="big">' + won(sku.per) + '<small>원/매</small></div></div>' +
-        '<div class="cfg"><b>' + sku.count + '매 · ' + won(sku.price) + '원</b><span>' + esc(sku.opt) + ' 구성 · ' + genre + wt + '</span><span>' + DATA.updated + ' 확인</span></div>' +
+        '<div class="cfg"><b>' + sku.count + '매 · ' + won(sku.price) + '원</b><span>' + esc(sku.opt) + ' 구성 · ' + genre + wt + '</span><span>' + (sku.checkedOn ? sku.checkedOn.replace(/-/g, ".") : DATA.updated) + ' 확인</span></div>' +
       '</div>' +
       '<div class="vs">' + hotBox +
         '<div class="vs-box thr"><span class="vs-k">쟁여템 기준가</span><span class="vs-v">' + won(sku.thr) + '원<small> 이하</small></span><span class="vs-d">이 가격 이하면 무조건 구매</span></div>' +
@@ -771,6 +774,7 @@ DEALRANGE = _deal_range(DATA)
 html = HTML.replace("__COUPANG__", COUPANG_JS)
 html = html.replace("__DATA__", DATA_JS)
 html = html.replace("__UPDATED__", DATA["updated"])
+html = html.replace("__PRICEASOF__", DATA.get("priceAsOf") or DATA["updated"])
 html = html.replace("__DEALRANGE__", DEALRANGE)
 html = html.replace("__NBRANDS__", str(len(DATA["brands"])))
 html = html.replace("__NSKUS__", str(len(DATA["skus"])))
