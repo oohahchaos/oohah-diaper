@@ -6,7 +6,8 @@
   data/skus.json   등록 상품 278개 + 마지막으로 확인된 최저가
   data/deals.json  누적 핫딜 기록
   data/data.json   사이트가 읽는 최종 데이터 (updated · deal_range · brands · skus · deals)
-  site/index.html  scripts/build_diaper_html.py 로 생성
+  site/index.html  scripts/build_diaper_html.py 로 생성 (A버전 · oohah-diaper.pages.dev)
+  site-b/index.html scripts/build_diaper_html_b.py 로 생성 (B버전 · oohah-diaper-b.pages.dev, 쿠팡 파트너스 제거판)
 
 안전 원칙
   - 에누리 카탈로그에서 가격을 새로 확인한 상품만 price/per 를 바꾼다.
@@ -763,6 +764,11 @@ def main():
     if r.returncode != 0:
         log("!! html build failed")
         return 3
+    # B버전(쿠팡 파트너스 제거판)은 방금 만든 site/index.html 에서 변환해 site-b/index.html 로 낸다.
+    r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "build_diaper_html_b.py")])
+    if r.returncode != 0:
+        log("!! html b build failed")
+        return 4
     return 0
 
 

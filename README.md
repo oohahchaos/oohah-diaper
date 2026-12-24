@@ -1,7 +1,7 @@
 # oohah-diaper
 
 기저귀 장당 최저가·핫딜 추적기 (OOHAH CHAOS)의 소스와 매일 자동 갱신 작업입니다.
-공개 사이트: https://oohah-diaper.pages.dev
+공개 사이트: https://oohah-diaper.pages.dev (A버전) · https://oohah-diaper-b.pages.dev (B버전 · 쿠팡 파트너스 제거판)
 
 ## 매일 자동으로 하는 일
 
@@ -11,8 +11,8 @@ GitHub Actions(`.github/workflows/daily-update.yml`)가 매일 06:00 KST(UTC 21:
 2. **다나와** 25개 상품도 읽어보고, 차단·오류면 **이전 값 그대로 둠**(덮어쓰지 않음)
 3. **지름알림**(핵심 4키워드: 기저귀·하기스·팸퍼스·나비잠, 1.2초 간격·403 즉시 중단)과 **베이비핫딜(bbhd.kr)** 검색에서 최근 30일 기저귀 핫딜 글을 읽어 새 것만 `data/deals.json`에 추가
 4. `data/data.json`(오늘 날짜 `YYYY.MM.DD`, 기준 단가 마지막 확인일 `priceAsOf`, 최근 30일 창, 상품별 핫딜 매칭·기준가)을 다시 계산
-5. `scripts/build_diaper_html.py`로 `site/index.html`을 만들고
-6. 바뀐 내용을 이 저장소에 커밋한 뒤 **Cloudflare Pages** 프로젝트 `oohah-diaper`로 배포
+5. `scripts/build_diaper_html.py`로 `site/index.html`(A버전)을 만들고, `scripts/build_diaper_html_b.py`로 그 A버전에서 쿠팡 파트너스 링크·고지·버튼을 걷어낸 `site-b/index.html`(B버전)을 만든 뒤
+6. 바뀐 내용을 이 저장소에 커밋한 뒤 **Cloudflare Pages** 프로젝트 `oohah-diaper`(A)와 `oohah-diaper-b`(B)로 함께 배포
 
 수동으로 돌리려면 Actions 탭 → `daily-update` → Run workflow(`workflow_dispatch`).
 
@@ -32,11 +32,13 @@ GitHub Actions(`.github/workflows/daily-update.yml`)가 매일 06:00 KST(UTC 21:
 ```
 .github/workflows/daily-update.yml  매일 06:00 KST + 수동 실행
 scripts/update_diaper.py            가격·핫딜 수집 → data.json → HTML 빌드
-scripts/build_diaper_html.py        data/data.json → site/index.html
+scripts/build_diaper_html.py        data/data.json → site/index.html (A버전)
+scripts/build_diaper_html_b.py      site/index.html → site-b/index.html (B버전, 쿠팡 파트너스 제거판)
 data/skus.json                      등록 상품 278개 + 마지막 확인 최저가
 data/deals.json                     핫딜 기록(최근 90일 보관)
 data/data.json                      사이트가 쓰는 최종 데이터(생성물)
-site/index.html, site/ads.txt       Cloudflare Pages에 배포되는 파일
+site/index.html, site/ads.txt       A버전 배포 파일 (oohah-diaper.pages.dev)
+site-b/index.html, site-b/ads.txt   B버전 배포 파일 (oohah-diaper-b.pages.dev) — 쿠팡 파트너스 고지·링크·버튼 없음, 에누리·다나와 최저가 비교 버튼만
 ```
 
 ## 필요한 Secrets
