@@ -1,9 +1,9 @@
 {
- "updated": "2026.12.24",
+ "updated": "2026.12.25",
  "priceAsOf": "2026.12.22",
  "deal_range": {
-  "from": "2026-11-24",
-  "to": "2026-12-24"
+  "from": "2026-11-25",
+  "to": "2026-12-25"
  },
  "brands": [
   "하기스",
@@ -3502,7 +3502,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 4,
+   "dealCount": 3,
    "thr": 380
   },
   {
@@ -3528,7 +3528,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 4,
+   "dealCount": 3,
    "thr": 440
   },
   {
@@ -3554,7 +3554,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 4,
+   "dealCount": 3,
    "thr": 520
   },
   {
@@ -7252,6 +7252,20 @@
  ],
  "deals": [
   {
+   "date": "2026-12-24",
+   "src": "토스",
+   "via": "지름알림",
+   "brand": "나비잠",
+   "line": "울트라씬듀얼핏",
+   "form": "팬티",
+   "stage": null,
+   "title": "나비잠 울트라씬듀얼핏 팬티 기저귀 Junior 18매 1팩",
+   "price": 10400,
+   "count": 18,
+   "per": 578,
+   "url": "https://shopping.toss.im/c/140168887"
+  },
+  {
    "date": "2026-12-23",
    "src": "토스",
    "via": "지름알림",
@@ -9150,48 +9164,6 @@
    "note": "78매 1박스 · 68,000원→30%",
    "url": "https://jirum-alarm.com/products/40884222",
    "per": 610
-  },
-  {
-   "date": "2026-11-24",
-   "src": "롯데온",
-   "via": "뽐뿌",
-   "brand": "보솜이",
-   "line": null,
-   "form": "팬티",
-   "stage": null,
-   "title": "보솜이 팬티기저귀 3~6단계 12팩",
-   "price": 86960,
-   "count": null,
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=751290",
-   "per": null
-  },
-  {
-   "date": "2026-11-24",
-   "src": "지마켓",
-   "via": "지름알림",
-   "brand": "나비잠",
-   "line": "울트라씬듀얼핏",
-   "form": "팬티",
-   "stage": null,
-   "title": "나비잠 울트라씬 듀얼핏 팬티 기저귀 6팩 47,970원",
-   "price": 47970,
-   "count": null,
-   "per": null,
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu\\u0026page=1\\u0026divpage=89\\u0026no=751297"
-  },
-  {
-   "date": "2026-11-24",
-   "src": "토스",
-   "via": "지름알림",
-   "brand": "나비잠",
-   "line": "시그니처",
-   "form": "팬티",
-   "stage": null,
-   "title": "나비잠 시그니처 팬티 기저귀 특대형(XL) 104매 4팩",
-   "price": 42500,
-   "count": null,
-   "per": null,
-   "url": "https://shopping.toss.im/c/422576597"
   }
  ]
 }
