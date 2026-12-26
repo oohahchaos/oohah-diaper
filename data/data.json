@@ -1,9 +1,9 @@
 {
- "updated": "2026.12.26",
+ "updated": "2026.12.27",
  "priceAsOf": "2026.12.22",
  "deal_range": {
-  "from": "2026-11-26",
-  "to": "2026-12-26"
+  "from": "2026-11-27",
+  "to": "2026-12-27"
  },
  "brands": [
   "하기스",
@@ -3497,12 +3497,12 @@
    "source": "enuri",
    "id": "sku134",
    "checkedOn": "2026-12-22",
-   "hot": null,
-   "hotDate": null,
-   "hotSrc": null,
-   "hotVia": null,
-   "hotTitle": null,
-   "dealCount": 3,
+   "hot": 491,
+   "hotDate": "2026-12-26",
+   "hotSrc": "토스",
+   "hotVia": "지름알림",
+   "hotTitle": "나비잠 시그니처 쿨썸머 프리미엄 기저귀 4단계 점보형 22매 1팩",
+   "dealCount": 4,
    "thr": 380
   },
   {
@@ -3528,7 +3528,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 3,
+   "dealCount": 4,
    "thr": 440
   },
   {
@@ -3554,7 +3554,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 3,
+   "dealCount": 4,
    "thr": 520
   },
   {
@@ -7252,6 +7252,20 @@
  ],
  "deals": [
   {
+   "date": "2026-12-26",
+   "src": "토스",
+   "via": "지름알림",
+   "brand": "나비잠",
+   "line": "시그니처",
+   "form": null,
+   "stage": 4,
+   "title": "나비잠 시그니처 쿨썸머 프리미엄 기저귀 4단계 점보형 22매 1팩",
+   "price": 10800,
+   "count": 22,
+   "per": 491,
+   "url": "https://shopping.toss.im/c/139459841"
+  },
+  {
    "date": "2026-12-25",
    "src": "지마켓",
    "via": "베이비핫딜",
@@ -9191,20 +9205,6 @@
    "count": null,
    "per": null,
    "url": "https://shopping.toss.im/c/141965643"
-  },
-  {
-   "date": "2026-11-26",
-   "src": "토스",
-   "via": "지름알림",
-   "brand": "하기스",
-   "line": "네이처메이드 밤부",
-   "form": "밴드",
-   "stage": 2,
-   "title": "하기스 네이처메이드 밤부 밴드형 기저귀 2단계 남여공용 58p 1팩",
-   "price": 22900,
-   "count": 58,
-   "per": 395,
-   "url": "https://shopping.toss.im/c/2344294201"
   }
  ]
 }
