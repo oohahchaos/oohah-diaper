@@ -1,9 +1,9 @@
 {
- "updated": "2026.12.27",
+ "updated": "2026.12.28",
  "priceAsOf": "2026.12.22",
  "deal_range": {
-  "from": "2026-11-27",
-  "to": "2026-12-27"
+  "from": "2026-11-28",
+  "to": "2026-12-28"
  },
  "brands": [
   "하기스",
@@ -44,7 +44,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 2025 네이처메이드 밴드형 기저귀 공용 1단계 198매",
-   "dealCount": 12,
+   "dealCount": 13,
    "thr": 220
   },
   {
@@ -70,7 +70,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 네이처메이드 밴드형 2단계 남여공용 58매 1팩",
-   "dealCount": 12,
+   "dealCount": 13,
    "thr": 280
   },
   {
@@ -96,7 +96,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 네이처메이드 밴드형 3단계 50매 3팩 (150매)",
-   "dealCount": 12,
+   "dealCount": 13,
    "thr": 330
   },
   {
@@ -117,13 +117,13 @@
    "source": "enuri",
    "id": "sku04",
    "checkedOn": "2026-12-22",
-   "hot": 483,
-   "hotDate": "2026-12-22",
+   "hot": 471,
+   "hotDate": "2026-12-27",
    "hotSrc": "토스",
    "hotVia": "지름알림",
-   "hotTitle": "하기스 네이처메이드 밴드형 기저귀 공용 4단계 80매",
-   "dealCount": 12,
-   "thr": 450
+   "hotTitle": "하기스 2025 네이처메이드 밴드형 기저귀 4단계 120매",
+   "dealCount": 13,
+   "thr": 440
   },
   {
    "brand": "하기스",
@@ -148,7 +148,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 네이처메이드 밴드 5단계 특대형 남여공용 68매",
-   "dealCount": 12,
+   "dealCount": 13,
    "thr": 540
   },
   {
@@ -174,7 +174,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 네이처메이드 밴드 6단계 남여공용 점보 40매",
-   "dealCount": 12,
+   "dealCount": 13,
    "thr": 530
   },
   {
@@ -200,7 +200,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 12,
+   "dealCount": 13,
    "thr": 360
   },
   {
@@ -226,7 +226,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 네이처메이드 팬티형 기저귀 여아용 3단계 64매",
-   "dealCount": 12,
+   "dealCount": 13,
    "thr": 420
   },
   {
@@ -252,7 +252,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 12,
+   "dealCount": 13,
    "thr": 500
   },
   {
@@ -278,7 +278,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 네이처메이드 팬티형 기저귀 여아용 5단계 88매",
-   "dealCount": 12,
+   "dealCount": 13,
    "thr": 620
   },
   {
@@ -304,7 +304,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 2025 네이처메이드 팬티형 기저귀 남아용 6단계 76매",
-   "dealCount": 12,
+   "dealCount": 13,
    "thr": 530
   },
   {
@@ -330,7 +330,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 매직컴포트 기저귀 1단계 남여공용 60매 1팩",
-   "dealCount": 8,
+   "dealCount": 9,
    "thr": 240
   },
   {
@@ -356,7 +356,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 매직컴포트 밴드형 2단계 S 공용 54매 1팩",
-   "dealCount": 8,
+   "dealCount": 9,
    "thr": 270
   },
   {
@@ -382,7 +382,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 매직컴포트 밴드형 3단계 68매 2팩 (136매)",
-   "dealCount": 8,
+   "dealCount": 9,
    "thr": 320
   },
   {
@@ -403,12 +403,12 @@
    "source": "enuri",
    "id": "sku15",
    "checkedOn": "2026-12-22",
-   "hot": 353,
-   "hotDate": "2026-12-01",
+   "hot": 348,
+   "hotDate": "2026-12-27",
    "hotSrc": "지마켓",
    "hotVia": "베이비핫딜",
-   "hotTitle": "지마켓)하기스 매직컴포트 기저귀 3박스 97,540원",
-   "dealCount": 8,
+   "hotTitle": "지마켓)하기스 매직컴포트 기저귀 3박스 96,320원",
+   "dealCount": 9,
    "thr": 330
   },
   {
@@ -434,7 +434,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 8,
+   "dealCount": 9,
    "thr": 460
   },
   {
@@ -460,7 +460,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 8,
+   "dealCount": 9,
    "thr": 410
   },
   {
@@ -486,7 +486,7 @@
    "hotSrc": "지마켓",
    "hotVia": "베이비핫딜",
    "hotTitle": "하기스 매직컴포트 기저귀 3박스 (4단계 기준)",
-   "dealCount": 8,
+   "dealCount": 9,
    "thr": 320
   },
   {
@@ -512,7 +512,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 8,
+   "dealCount": 9,
    "thr": 580
   },
   {
@@ -538,7 +538,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 8,
+   "dealCount": 9,
    "thr": 690
   },
   {
@@ -1760,7 +1760,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 5,
+   "dealCount": 4,
    "thr": 350
   },
   {
@@ -1786,7 +1786,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "팸퍼스 2026 통잠팬티 밤기저귀 4단계 120매",
-   "dealCount": 5,
+   "dealCount": 4,
    "thr": 410
   },
   {
@@ -1812,7 +1812,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 5,
+   "dealCount": 4,
    "thr": 460
   },
   {
@@ -1838,7 +1838,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 5,
+   "dealCount": 4,
    "thr": 560
   },
   {
@@ -1864,7 +1864,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 2,
+   "dealCount": 1,
    "thr": 190
   },
   {
@@ -1890,7 +1890,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 2,
+   "dealCount": 1,
    "thr": 210
   },
   {
@@ -1916,7 +1916,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 2,
+   "dealCount": 1,
    "thr": 260
   },
   {
@@ -1942,7 +1942,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 2,
+   "dealCount": 1,
    "thr": 300
   },
   {
@@ -1968,7 +1968,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 2,
+   "dealCount": 1,
    "thr": 340
   },
   {
@@ -1989,12 +1989,12 @@
    "source": "enuri",
    "id": "sku76",
    "checkedOn": "2026-12-22",
-   "hot": 400,
-   "hotDate": "2026-11-27",
-   "hotSrc": "토스쇼핑",
-   "hotVia": "지름알림",
-   "hotTitle": "보솜이 리얼코튼 오가니크 팬티형 중형(3단계) 128매",
-   "dealCount": 2,
+   "hot": null,
+   "hotDate": null,
+   "hotSrc": null,
+   "hotVia": null,
+   "hotTitle": null,
+   "dealCount": 1,
    "thr": 290
   },
   {
@@ -2020,7 +2020,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 2,
+   "dealCount": 1,
    "thr": 300
   },
   {
@@ -2046,7 +2046,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 2,
+   "dealCount": 1,
    "thr": 360
   },
   {
@@ -2072,7 +2072,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 2,
+   "dealCount": 1,
    "thr": 450
   },
   {
@@ -4516,7 +4516,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 2,
+   "dealCount": 0,
    "thr": 370
   },
   {
@@ -4542,7 +4542,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 2,
+   "dealCount": 0,
    "thr": 410
   },
   {
@@ -4568,7 +4568,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 2,
+   "dealCount": 0,
    "thr": 450
   },
   {
@@ -4589,13 +4589,13 @@
    "source": "enuri",
    "id": "sku176",
    "checkedOn": "2026-12-22",
-   "hot": 469,
-   "hotDate": "2026-11-27",
-   "hotSrc": "토스쇼핑",
-   "hotVia": "지름알림",
-   "hotTitle": "킨도 오슬림 밴드형 기저귀 5단계 28매입 4팩",
-   "dealCount": 2,
-   "thr": 440
+   "hot": null,
+   "hotDate": null,
+   "hotSrc": null,
+   "hotVia": null,
+   "hotTitle": null,
+   "dealCount": 0,
+   "thr": 500
   },
   {
    "brand": "킨도",
@@ -4620,7 +4620,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 2,
+   "dealCount": 0,
    "thr": 500
   },
   {
@@ -4646,7 +4646,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 2,
+   "dealCount": 0,
    "thr": 490
   },
   {
@@ -4672,7 +4672,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 2,
+   "dealCount": 0,
    "thr": 370
   },
   {
@@ -7252,6 +7252,34 @@
  ],
  "deals": [
   {
+   "date": "2026-12-27",
+   "src": "지마켓",
+   "via": "베이비핫딜",
+   "brand": "하기스",
+   "line": "매직컴포트",
+   "form": null,
+   "stage": 4,
+   "title": "지마켓)하기스 매직컴포트 기저귀 3박스 96,320원",
+   "price": 96320,
+   "count": null,
+   "per": 348,
+   "url": "https://bbhd.kr/bbs/bbs/board.php?bo_table=free&wr_id=37964"
+  },
+  {
+   "date": "2026-12-27",
+   "src": "토스",
+   "via": "지름알림",
+   "brand": "하기스",
+   "line": "네이처메이드",
+   "form": "밴드",
+   "stage": 4,
+   "title": "하기스 2025 네이처메이드 밴드형 기저귀 4단계 120매",
+   "price": 56500,
+   "count": 120,
+   "per": 471,
+   "url": "https://shopping.toss.im/c/336037275"
+  },
+  {
    "date": "2026-12-26",
    "src": "토스",
    "via": "지름알림",
@@ -9148,63 +9176,6 @@
    "count": null,
    "url": "https://jirum-alarm.com/products/41289025",
    "per": null
-  },
-  {
-   "date": "2026-11-27",
-   "src": "11번가",
-   "via": "베이비핫딜",
-   "brand": "팸퍼스",
-   "line": "통잠팬티",
-   "form": "팬티",
-   "stage": null,
-   "title": "11번가)팸퍼스 통잠팬티 기저귀 2박스 체감가 75,160원",
-   "price": 75160,
-   "count": null,
-   "per": null,
-   "url": "https://bbhd.kr/bbs/bbs/board.php?bo_table=free&wr_id=37272"
-  },
-  {
-   "date": "2026-11-27",
-   "src": "토스쇼핑",
-   "via": "지름알림",
-   "brand": "킨도",
-   "line": "오슬림",
-   "form": "밴드",
-   "stage": 5,
-   "title": "킨도 오슬림 밴드형 기저귀 5단계 28매입 4팩",
-   "price": 52500,
-   "count": 112,
-   "note": "28매×4팩=총 112매 · 75,000원→30%",
-   "url": "https://jirum-alarm.com/products/41119519",
-   "per": 469
-  },
-  {
-   "date": "2026-11-27",
-   "src": "토스쇼핑",
-   "via": "지름알림",
-   "brand": "보솜이",
-   "line": "리얼코튼",
-   "form": "팬티",
-   "stage": 3,
-   "title": "보솜이 리얼코튼 오가니크 팬티형 중형(3단계) 128매",
-   "price": 51200,
-   "count": 128,
-   "url": "https://shopping.toss.im/c/145348997",
-   "per": 400
-  },
-  {
-   "date": "2026-11-27",
-   "src": "토스",
-   "via": "지름알림",
-   "brand": "킨도",
-   "line": "오슬림",
-   "form": "밴드",
-   "stage": 5,
-   "title": "킨도 오슬림 밴드형 기저귀 5단계 28매입 4팩",
-   "price": 45000,
-   "count": null,
-   "per": null,
-   "url": "https://shopping.toss.im/c/141965643"
   }
  ]
 }
