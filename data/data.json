@@ -1,9 +1,9 @@
 {
- "updated": "2026.12.28",
+ "updated": "2026.12.29",
  "priceAsOf": "2026.12.22",
  "deal_range": {
-  "from": "2026-11-28",
-  "to": "2026-12-28"
+  "from": "2026-11-29",
+  "to": "2026-12-29"
  },
  "brands": [
   "하기스",
@@ -330,7 +330,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 매직컴포트 기저귀 1단계 남여공용 60매 1팩",
-   "dealCount": 9,
+   "dealCount": 11,
    "thr": 240
   },
   {
@@ -356,7 +356,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 매직컴포트 밴드형 2단계 S 공용 54매 1팩",
-   "dealCount": 9,
+   "dealCount": 11,
    "thr": 270
   },
   {
@@ -382,7 +382,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 매직컴포트 밴드형 3단계 68매 2팩 (136매)",
-   "dealCount": 9,
+   "dealCount": 11,
    "thr": 320
   },
   {
@@ -403,13 +403,13 @@
    "source": "enuri",
    "id": "sku15",
    "checkedOn": "2026-12-22",
-   "hot": 348,
-   "hotDate": "2026-12-27",
+   "hot": 341,
+   "hotDate": "2026-12-28",
    "hotSrc": "지마켓",
    "hotVia": "베이비핫딜",
-   "hotTitle": "지마켓)하기스 매직컴포트 기저귀 3박스 96,320원",
-   "dealCount": 9,
-   "thr": 330
+   "hotTitle": "지마켓)하기스 매직컴포트 기저귀 3박스 94,320원",
+   "dealCount": 11,
+   "thr": 320
   },
   {
    "brand": "하기스",
@@ -434,7 +434,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 9,
+   "dealCount": 11,
    "thr": 460
   },
   {
@@ -460,7 +460,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 9,
+   "dealCount": 11,
    "thr": 410
   },
   {
@@ -481,12 +481,12 @@
    "source": "enuri",
    "id": "sku18",
    "checkedOn": "2026-12-22",
-   "hot": 344,
-   "hotDate": "2026-12-18",
+   "hot": 341,
+   "hotDate": "2026-12-28",
    "hotSrc": "지마켓",
    "hotVia": "베이비핫딜",
-   "hotTitle": "하기스 매직컴포트 기저귀 3박스 (4단계 기준)",
-   "dealCount": 9,
+   "hotTitle": "지마켓)하기스 매직컴포트 기저귀 3박스 94,320원",
+   "dealCount": 11,
    "thr": 320
   },
   {
@@ -512,7 +512,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 9,
+   "dealCount": 11,
    "thr": 580
   },
   {
@@ -538,7 +538,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 9,
+   "dealCount": 11,
    "thr": 690
   },
   {
@@ -564,7 +564,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 10,
+   "dealCount": 11,
    "thr": 240
   },
   {
@@ -590,7 +590,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 맥스드라이 밴드형 기저귀 2단계 116매",
-   "dealCount": 10,
+   "dealCount": 11,
    "thr": 270
   },
   {
@@ -616,7 +616,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 맥스드라이 밴드 기저귀 3단계 중형 남여공용 72매",
-   "dealCount": 10,
+   "dealCount": 11,
    "thr": 340
   },
   {
@@ -642,7 +642,7 @@
    "hotSrc": "지마켓",
    "hotVia": "베이비핫딜",
    "hotTitle": "지마켓)하기스 맥스드라이 기저귀 3박스 체감가 121,400원",
-   "dealCount": 10,
+   "dealCount": 11,
    "thr": 360
   },
   {
@@ -668,7 +668,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 맥스드라이 밴드 기저귀 5단계 특대형 남여공용 50매",
-   "dealCount": 10,
+   "dealCount": 11,
    "thr": 490
   },
   {
@@ -694,7 +694,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 10,
+   "dealCount": 11,
    "thr": 620
   },
   {
@@ -720,7 +720,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 10,
+   "dealCount": 11,
    "thr": 320
   },
   {
@@ -746,7 +746,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 10,
+   "dealCount": 11,
    "thr": 380
   },
   {
@@ -772,7 +772,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 10,
+   "dealCount": 11,
    "thr": 350
   },
   {
@@ -798,7 +798,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 10,
+   "dealCount": 11,
    "thr": 560
   },
   {
@@ -824,7 +824,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 10,
+   "dealCount": 11,
    "thr": 640
   },
   {
@@ -1760,7 +1760,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 4,
+   "dealCount": 5,
    "thr": 350
   },
   {
@@ -1786,7 +1786,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "팸퍼스 2026 통잠팬티 밤기저귀 4단계 120매",
-   "dealCount": 4,
+   "dealCount": 5,
    "thr": 410
   },
   {
@@ -1812,7 +1812,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 4,
+   "dealCount": 5,
    "thr": 460
   },
   {
@@ -1838,7 +1838,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 4,
+   "dealCount": 5,
    "thr": 560
   },
   {
@@ -7252,6 +7252,48 @@
  ],
  "deals": [
   {
+   "date": "2026-12-29",
+   "src": "지마켓",
+   "via": "지름알림",
+   "brand": "하기스",
+   "line": "매직컴포트",
+   "form": null,
+   "stage": null,
+   "title": "하기스 매직컴포트 밴드/팬티 기저귀 3박스 94,320원",
+   "price": 94320,
+   "count": null,
+   "per": null,
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu\\u0026page=1\\u0026divpage=89\\u0026no=759410"
+  },
+  {
+   "date": "2026-12-28",
+   "src": "지마켓",
+   "via": "베이비핫딜",
+   "brand": "하기스",
+   "line": "매직컴포트",
+   "form": null,
+   "stage": 4,
+   "title": "지마켓)하기스 매직컴포트 기저귀 3박스 94,320원",
+   "price": 94320,
+   "count": null,
+   "per": 341,
+   "url": "https://bbhd.kr/bbs/bbs/board.php?bo_table=free&wr_id=37993"
+  },
+  {
+   "date": "2026-12-28",
+   "src": "토스",
+   "via": "지름알림",
+   "brand": "하기스",
+   "line": "맥스드라이",
+   "form": "팬티",
+   "stage": 4,
+   "title": "하기스 2025 맥스드라이 팬티형 기저귀 여아용 4단계 52매",
+   "price": 30400,
+   "count": 52,
+   "per": 585,
+   "url": "https://shopping.toss.im/c/336180623"
+  },
+  {
    "date": "2026-12-27",
    "src": "지마켓",
    "via": "베이비핫딜",
@@ -8728,6 +8770,20 @@
    "note": "기프티콘 7천원 포함 체감 100,880원 · 혼합 구성",
    "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755898",
    "per": null
+  },
+  {
+   "date": "2026-12-11",
+   "src": "토스",
+   "via": "지름알림",
+   "brand": "팸퍼스",
+   "line": "통잠팬티",
+   "form": "팬티",
+   "stage": 4,
+   "title": "팸퍼스 2026 통잠팬티 밤기저귀 4단계 120매",
+   "price": 58500,
+   "count": 120,
+   "per": 488,
+   "url": "https://shopping.toss.im/c/2034017165"
   },
   {
    "date": "2026-12-11",
