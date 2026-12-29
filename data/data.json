@@ -1,9 +1,9 @@
 {
- "updated": "2026.12.29",
+ "updated": "2026.12.30",
  "priceAsOf": "2026.12.22",
  "deal_range": {
-  "from": "2026-11-29",
-  "to": "2026-12-29"
+  "from": "2026-11-30",
+  "to": "2026-12-30"
  },
  "brands": [
   "하기스",
@@ -1760,7 +1760,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 5,
+   "dealCount": 4,
    "thr": 350
   },
   {
@@ -1786,7 +1786,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "팸퍼스 2026 통잠팬티 밤기저귀 4단계 120매",
-   "dealCount": 5,
+   "dealCount": 4,
    "thr": 410
   },
   {
@@ -1812,7 +1812,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 5,
+   "dealCount": 4,
    "thr": 460
   },
   {
@@ -1838,7 +1838,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 5,
+   "dealCount": 4,
    "thr": 560
   },
   {
@@ -9218,20 +9218,6 @@
    "count": 64,
    "per": 477,
    "url": "https://shopping.toss.im/c/336066473"
-  },
-  {
-   "date": "2026-11-29",
-   "src": "11번가",
-   "via": "뽐뿌·지름알림",
-   "brand": "팸퍼스",
-   "line": "통잠팬티",
-   "form": "팬티",
-   "stage": null,
-   "title": "팸퍼스 2027년형 통잠팬티 기저귀 4~6단계 8팩 (총 2박스)",
-   "price": 92790,
-   "count": null,
-   "url": "https://jirum-alarm.com/products/41289025",
-   "per": null
   }
  ]
 }
