@@ -1,9 +1,9 @@
 {
- "updated": "2026.12.31",
+ "updated": "2027.01.01",
  "priceAsOf": "2026.12.22",
  "deal_range": {
-  "from": "2026-12-01",
-  "to": "2026-12-31"
+  "from": "2026-12-02",
+  "to": "2027-01-01"
  },
  "brands": [
   "하기스",
@@ -44,7 +44,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 2025 네이처메이드 밴드형 기저귀 공용 1단계 198매",
-   "dealCount": 11,
+   "dealCount": 13,
    "thr": 220
   },
   {
@@ -65,12 +65,12 @@
    "source": "enuri",
    "id": "sku02",
    "checkedOn": "2026-12-22",
-   "hot": 412,
-   "hotDate": "2026-12-15",
-   "hotSrc": "토스쇼핑",
+   "hot": 376,
+   "hotDate": "2026-12-31",
+   "hotSrc": "토스",
    "hotVia": "지름알림",
-   "hotTitle": "하기스 네이처메이드 밴드형 2단계 남여공용 58매 1팩",
-   "dealCount": 11,
+   "hotTitle": "하기스 2025 네이처메이드 밴드형 기저귀 2단계 58매",
+   "dealCount": 13,
    "thr": 280
   },
   {
@@ -96,7 +96,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 네이처메이드 밴드형 3단계 50매 3팩 (150매)",
-   "dealCount": 11,
+   "dealCount": 13,
    "thr": 330
   },
   {
@@ -122,7 +122,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 2025 네이처메이드 밴드형 기저귀 4단계 120매",
-   "dealCount": 11,
+   "dealCount": 13,
    "thr": 440
   },
   {
@@ -148,7 +148,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 네이처메이드 밴드 5단계 특대형 남여공용 68매",
-   "dealCount": 11,
+   "dealCount": 13,
    "thr": 540
   },
   {
@@ -174,7 +174,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 네이처메이드 밴드 6단계 남여공용 점보 40매",
-   "dealCount": 11,
+   "dealCount": 13,
    "thr": 530
   },
   {
@@ -200,7 +200,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 11,
+   "dealCount": 13,
    "thr": 360
   },
   {
@@ -226,7 +226,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 11,
+   "dealCount": 13,
    "thr": 420
   },
   {
@@ -252,7 +252,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 11,
+   "dealCount": 13,
    "thr": 500
   },
   {
@@ -278,7 +278,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 네이처메이드 팬티형 기저귀 여아용 5단계 88매",
-   "dealCount": 11,
+   "dealCount": 13,
    "thr": 620
   },
   {
@@ -304,7 +304,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 2025 네이처메이드 팬티형 기저귀 남아용 6단계 76매",
-   "dealCount": 11,
+   "dealCount": 13,
    "thr": 530
   },
   {
@@ -330,7 +330,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 매직컴포트 기저귀 1단계 남여공용 60매 1팩",
-   "dealCount": 11,
+   "dealCount": 10,
    "thr": 240
   },
   {
@@ -356,7 +356,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 매직컴포트 밴드형 2단계 S 공용 54매 1팩",
-   "dealCount": 11,
+   "dealCount": 10,
    "thr": 270
   },
   {
@@ -382,7 +382,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 매직컴포트 밴드형 3단계 68매 2팩 (136매)",
-   "dealCount": 11,
+   "dealCount": 10,
    "thr": 320
   },
   {
@@ -408,7 +408,7 @@
    "hotSrc": "지마켓",
    "hotVia": "베이비핫딜",
    "hotTitle": "지마켓)하기스 매직컴포트 기저귀 3박스 94,320원",
-   "dealCount": 11,
+   "dealCount": 10,
    "thr": 320
   },
   {
@@ -434,7 +434,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 11,
+   "dealCount": 10,
    "thr": 460
   },
   {
@@ -460,7 +460,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 11,
+   "dealCount": 10,
    "thr": 410
   },
   {
@@ -486,7 +486,7 @@
    "hotSrc": "지마켓",
    "hotVia": "베이비핫딜",
    "hotTitle": "지마켓)하기스 매직컴포트 기저귀 3박스 94,320원",
-   "dealCount": 11,
+   "dealCount": 10,
    "thr": 320
   },
   {
@@ -512,7 +512,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 11,
+   "dealCount": 10,
    "thr": 580
   },
   {
@@ -538,7 +538,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 11,
+   "dealCount": 10,
    "thr": 690
   },
   {
@@ -564,7 +564,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 12,
+   "dealCount": 11,
    "thr": 240
   },
   {
@@ -590,7 +590,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 맥스드라이 밴드형 기저귀 2단계 116매",
-   "dealCount": 12,
+   "dealCount": 11,
    "thr": 270
   },
   {
@@ -616,7 +616,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 맥스드라이 밴드 기저귀 3단계 중형 남여공용 72매",
-   "dealCount": 12,
+   "dealCount": 11,
    "thr": 340
   },
   {
@@ -642,7 +642,7 @@
    "hotSrc": "지마켓",
    "hotVia": "베이비핫딜",
    "hotTitle": "지마켓)하기스 맥스드라이 기저귀 3박스 체감가 121,400원",
-   "dealCount": 12,
+   "dealCount": 11,
    "thr": 360
   },
   {
@@ -668,7 +668,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 맥스드라이 밴드 기저귀 5단계 특대형 남여공용 50매",
-   "dealCount": 12,
+   "dealCount": 11,
    "thr": 490
   },
   {
@@ -694,7 +694,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 12,
+   "dealCount": 11,
    "thr": 620
   },
   {
@@ -720,7 +720,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 12,
+   "dealCount": 11,
    "thr": 320
   },
   {
@@ -746,7 +746,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 12,
+   "dealCount": 11,
    "thr": 380
   },
   {
@@ -772,7 +772,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 12,
+   "dealCount": 11,
    "thr": 350
   },
   {
@@ -798,7 +798,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 12,
+   "dealCount": 11,
    "thr": 560
   },
   {
@@ -824,7 +824,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 12,
+   "dealCount": 11,
    "thr": 640
   },
   {
@@ -3580,7 +3580,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 8,
+   "dealCount": 7,
    "thr": 220
   },
   {
@@ -3606,7 +3606,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 8,
+   "dealCount": 7,
    "thr": 230
   },
   {
@@ -3632,7 +3632,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 8,
+   "dealCount": 7,
    "thr": 250
   },
   {
@@ -3658,7 +3658,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "나비잠 울트라씬 듀얼핏 밴드형 특대형 32매 1팩",
-   "dealCount": 8,
+   "dealCount": 7,
    "thr": 290
   },
   {
@@ -3684,7 +3684,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 8,
+   "dealCount": 7,
    "thr": 260
   },
   {
@@ -3710,7 +3710,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 8,
+   "dealCount": 7,
    "thr": 270
   },
   {
@@ -3736,7 +3736,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "나비잠 울트라씬 듀얼핏 팬티 XL 26매 1팩",
-   "dealCount": 8,
+   "dealCount": 7,
    "thr": 320
   },
   {
@@ -3762,7 +3762,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 8,
+   "dealCount": 7,
    "thr": 370
   },
   {
@@ -7252,6 +7252,34 @@
  ],
  "deals": [
   {
+   "date": "2026-12-31",
+   "src": "토스",
+   "via": "지름알림",
+   "brand": "하기스",
+   "line": "네이처메이드",
+   "form": "밴드",
+   "stage": 2,
+   "title": "하기스 네이처메이드 밴드형 기저귀 2단계 남여공용 58매",
+   "price": 25500,
+   "count": 58,
+   "per": 440,
+   "url": "https://shopping.toss.im/c/2636345419"
+  },
+  {
+   "date": "2026-12-31",
+   "src": "토스",
+   "via": "지름알림",
+   "brand": "하기스",
+   "line": "네이처메이드",
+   "form": "밴드",
+   "stage": 2,
+   "title": "하기스 2025 네이처메이드 밴드형 기저귀 2단계 58매",
+   "price": 21800,
+   "count": 58,
+   "per": 376,
+   "url": "https://shopping.toss.im/c/336019745"
+  },
+  {
    "date": "2026-12-30",
    "src": "토스",
    "via": "지름알림",
@@ -9147,48 +9175,6 @@
    "note": "네이버 가격비교 8% 할인 · 12-09 딜 종료(기준가 31,700원 복귀)",
    "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258711100",
    "per": 365
-  },
-  {
-   "date": "2026-12-01",
-   "src": "지마켓",
-   "via": "베이비핫딜",
-   "brand": "하기스",
-   "line": "매직컴포트",
-   "form": null,
-   "stage": 4,
-   "title": "지마켓)하기스 매직컴포트 기저귀 3박스 97,540원",
-   "price": 97540,
-   "count": null,
-   "per": 353,
-   "url": "https://bbhd.kr/bbs/bbs/board.php?bo_table=free&wr_id=37357"
-  },
-  {
-   "date": "2026-12-01",
-   "src": "지마켓",
-   "via": "지름알림",
-   "brand": "나비잠",
-   "line": "울트라씬듀얼핏",
-   "form": "팬티",
-   "stage": null,
-   "title": "나비잠 울트라씬 듀얼핏 팬티 기저귀 6팩",
-   "price": 47900,
-   "count": null,
-   "per": null,
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu\\u0026page=1\\u0026divpage=89\\u0026no=753070"
-  },
-  {
-   "date": "2026-12-01",
-   "src": "토스",
-   "via": "지름알림",
-   "brand": "하기스",
-   "line": "맥스드라이",
-   "form": "밴드",
-   "stage": 2,
-   "title": "하기스 맥스드라이 밴드형 기저귀 공용 2단계 58매",
-   "price": 20650,
-   "count": 58,
-   "per": 356,
-   "url": "https://shopping.toss.im/c/336118545"
   }
  ]
 }
