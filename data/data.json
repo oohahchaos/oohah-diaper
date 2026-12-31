@@ -1,9 +1,9 @@
 {
- "updated": "2026.12.30",
+ "updated": "2026.12.31",
  "priceAsOf": "2026.12.22",
  "deal_range": {
-  "from": "2026-11-30",
-  "to": "2026-12-30"
+  "from": "2026-12-01",
+  "to": "2026-12-31"
  },
  "brands": [
   "하기스",
@@ -44,7 +44,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 2025 네이처메이드 밴드형 기저귀 공용 1단계 198매",
-   "dealCount": 13,
+   "dealCount": 11,
    "thr": 220
   },
   {
@@ -70,7 +70,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 네이처메이드 밴드형 2단계 남여공용 58매 1팩",
-   "dealCount": 13,
+   "dealCount": 11,
    "thr": 280
   },
   {
@@ -96,7 +96,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 네이처메이드 밴드형 3단계 50매 3팩 (150매)",
-   "dealCount": 13,
+   "dealCount": 11,
    "thr": 330
   },
   {
@@ -122,7 +122,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 2025 네이처메이드 밴드형 기저귀 4단계 120매",
-   "dealCount": 13,
+   "dealCount": 11,
    "thr": 440
   },
   {
@@ -148,7 +148,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 네이처메이드 밴드 5단계 특대형 남여공용 68매",
-   "dealCount": 13,
+   "dealCount": 11,
    "thr": 540
   },
   {
@@ -174,7 +174,7 @@
    "hotSrc": "토스쇼핑",
    "hotVia": "지름알림",
    "hotTitle": "하기스 네이처메이드 밴드 6단계 남여공용 점보 40매",
-   "dealCount": 13,
+   "dealCount": 11,
    "thr": 530
   },
   {
@@ -200,7 +200,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 13,
+   "dealCount": 11,
    "thr": 360
   },
   {
@@ -221,12 +221,12 @@
    "source": "enuri",
    "id": "sku08",
    "checkedOn": "2026-12-22",
-   "hot": 477,
-   "hotDate": "2026-11-30",
-   "hotSrc": "토스",
-   "hotVia": "지름알림",
-   "hotTitle": "하기스 네이처메이드 팬티형 기저귀 여아용 3단계 64매",
-   "dealCount": 13,
+   "hot": null,
+   "hotDate": null,
+   "hotSrc": null,
+   "hotVia": null,
+   "hotTitle": null,
+   "dealCount": 11,
    "thr": 420
   },
   {
@@ -252,7 +252,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 13,
+   "dealCount": 11,
    "thr": 500
   },
   {
@@ -278,7 +278,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 네이처메이드 팬티형 기저귀 여아용 5단계 88매",
-   "dealCount": 13,
+   "dealCount": 11,
    "thr": 620
   },
   {
@@ -304,7 +304,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 2025 네이처메이드 팬티형 기저귀 남아용 6단계 76매",
-   "dealCount": 13,
+   "dealCount": 11,
    "thr": 530
   },
   {
@@ -564,7 +564,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 11,
+   "dealCount": 12,
    "thr": 240
   },
   {
@@ -590,7 +590,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 맥스드라이 밴드형 기저귀 2단계 116매",
-   "dealCount": 11,
+   "dealCount": 12,
    "thr": 270
   },
   {
@@ -616,7 +616,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 맥스드라이 밴드 기저귀 3단계 중형 남여공용 72매",
-   "dealCount": 11,
+   "dealCount": 12,
    "thr": 340
   },
   {
@@ -642,7 +642,7 @@
    "hotSrc": "지마켓",
    "hotVia": "베이비핫딜",
    "hotTitle": "지마켓)하기스 맥스드라이 기저귀 3박스 체감가 121,400원",
-   "dealCount": 11,
+   "dealCount": 12,
    "thr": 360
   },
   {
@@ -668,7 +668,7 @@
    "hotSrc": "토스",
    "hotVia": "지름알림",
    "hotTitle": "하기스 맥스드라이 밴드 기저귀 5단계 특대형 남여공용 50매",
-   "dealCount": 11,
+   "dealCount": 12,
    "thr": 490
   },
   {
@@ -694,7 +694,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 11,
+   "dealCount": 12,
    "thr": 620
   },
   {
@@ -720,7 +720,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 11,
+   "dealCount": 12,
    "thr": 320
   },
   {
@@ -746,7 +746,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 11,
+   "dealCount": 12,
    "thr": 380
   },
   {
@@ -772,7 +772,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 11,
+   "dealCount": 12,
    "thr": 350
   },
   {
@@ -798,7 +798,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 11,
+   "dealCount": 12,
    "thr": 560
   },
   {
@@ -824,7 +824,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 11,
+   "dealCount": 12,
    "thr": 640
   },
   {
@@ -5036,7 +5036,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 6,
+   "dealCount": 5,
    "thr": 270
   },
   {
@@ -5062,7 +5062,7 @@
    "hotSrc": "아이품고",
    "hotVia": "선물특가",
    "hotTitle": "[모모래빗] 에코씽씽 밴드기저귀 S (4팩) (36매 4팩 총 144매)",
-   "dealCount": 6,
+   "dealCount": 5,
    "thr": 250
   },
   {
@@ -5088,7 +5088,7 @@
    "hotSrc": "아이품고",
    "hotVia": "선물특가",
    "hotTitle": "[모모래빗] 에코씽씽 밴드기저귀 M (4팩) (32매 4팩 총 128매)",
-   "dealCount": 6,
+   "dealCount": 5,
    "thr": 280
   },
   {
@@ -5114,7 +5114,7 @@
    "hotSrc": "아이품고",
    "hotVia": "선물특가",
    "hotTitle": "[모모래빗] 에코씽씽 밴드기저귀 L (4팩) (30매 4팩 총 120매)",
-   "dealCount": 6,
+   "dealCount": 5,
    "thr": 300
   },
   {
@@ -5140,7 +5140,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 6,
+   "dealCount": 5,
    "thr": 320
   },
   {
@@ -5166,7 +5166,7 @@
    "hotSrc": null,
    "hotVia": null,
    "hotTitle": null,
-   "dealCount": 6,
+   "dealCount": 5,
    "thr": 260
   },
   {
@@ -5192,7 +5192,7 @@
    "hotSrc": "아이품고",
    "hotVia": "선물특가",
    "hotTitle": "[모모래빗] 에코씽씽 팬티기저귀 남아 L (4팩) (26매 4팩 총 104매)",
-   "dealCount": 6,
+   "dealCount": 5,
    "thr": 280
   },
   {
@@ -5218,7 +5218,7 @@
    "hotSrc": "아이품고",
    "hotVia": "선물특가",
    "hotTitle": "[모모래빗] 에코씽씽 팬티기저귀 남아 XL (4팩) (22매 4팩 총 88매)",
-   "dealCount": 6,
+   "dealCount": 5,
    "thr": 360
   },
   {
@@ -7252,6 +7252,20 @@
  ],
  "deals": [
   {
+   "date": "2026-12-30",
+   "src": "토스",
+   "via": "지름알림",
+   "brand": "하기스",
+   "line": "맥스드라이",
+   "form": "팬티",
+   "stage": 6,
+   "title": "하기스 맥스드라이 팬티형 기저귀 여아용 6단계 38매",
+   "price": 30400,
+   "count": 38,
+   "per": 800,
+   "url": "https://shopping.toss.im/c/336234715"
+  },
+  {
    "date": "2026-12-29",
    "src": "지마켓",
    "via": "지름알림",
@@ -9175,49 +9189,6 @@
    "count": 58,
    "per": 356,
    "url": "https://shopping.toss.im/c/336118545"
-  },
-  {
-   "date": "2026-11-30",
-   "src": "11번가",
-   "via": "베이비핫딜",
-   "brand": "모모래빗",
-   "line": "에코씽씽",
-   "form": "팬티",
-   "stage": null,
-   "title": "11번가) 모모래빗 기저귀 에코씽씽 8팩 64,900원",
-   "price": 64900,
-   "count": null,
-   "note": "에코씽씽 팬티 8팩 기준 · 카카오페이머니 결제 시 · 11번가 앱 진입 필요 · 사이즈·매수 미확인",
-   "url": "https://bbhd.kr/bbs/bbs/board.php?bo_table=free&wr_id=37323",
-   "per": null
-  },
-  {
-   "date": "2026-11-30",
-   "src": "토스",
-   "via": "지름알림",
-   "brand": "하기스",
-   "line": "네이처메이드",
-   "form": "팬티",
-   "stage": 6,
-   "title": "하기스 네이처메이드 팬티형 기저귀 여아용 6단계 76매",
-   "price": 57500,
-   "count": 76,
-   "per": 757,
-   "url": "https://shopping.toss.im/c/336089993"
-  },
-  {
-   "date": "2026-11-30",
-   "src": "토스",
-   "via": "지름알림",
-   "brand": "하기스",
-   "line": "네이처메이드",
-   "form": "팬티",
-   "stage": 3,
-   "title": "하기스 네이처메이드 팬티형 기저귀 여아용 3단계 64매",
-   "price": 30500,
-   "count": 64,
-   "per": 477,
-   "url": "https://shopping.toss.im/c/336066473"
   }
  ]
 }
